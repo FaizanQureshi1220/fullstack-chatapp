@@ -1,5 +1,3 @@
-[![Fork Button](https://img.shields.io/github/forks/iemafzalhassan/full-stack_chatApp?style=social)](https://github.com/iemafzalhassan/full-stack_chatApp/fork)
-
 
 # Real-Time Chat Application
 
@@ -232,12 +230,5 @@ This project is licensed under the MIT License. See the LICENSE file for more de
 
 
 
-
-
-
-
-
-
-
-
+# fullstack-chatapp
 
